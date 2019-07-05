@@ -1,6 +1,6 @@
 # Cafe24 - Assignment 1주차 과제
 
-## 데이터베이스 설계하기
+## 1주차 - 설계(사용자 시나리오,ERD)
 
 1. 과제 목표 [과제목표 바로가기](https://github.com/2BSJ/Cafe24-assignment1/blob/master/Shoppingmall-usecase/goal.md)
 1. usecase diagram 만들기 [usecase diagram 바로가기](https://github.com/2BSJ/Cafe24-assignment1/blob/master/Shoppingmall-usecase/usecasediagram.md)
