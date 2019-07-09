@@ -1,4 +1,5 @@
-#### 2주차 과제 개요
+## 1. 개요
+### 1.1 기본 요구사항은 다음과 같습니다.
 1. ERD -> DB 구현 
 2. Backend API 구현 
 	->API 사양관리 -> Swagger -> API 목록(+사양)
@@ -14,12 +15,13 @@
 	-> 사용자 시나리오 기준 기능 구현이 얼마나 됬는지 경과 적어놓고 
 	-> get은 변화가없다 post는 하나라도 변화가 있따? get을쓰면 캐쉬를 쓸수있다?
 
-Tip. TDD -> 테스트 주도 개발
-	->로그인
+    >Tip. TDD -> 테스트 주도 개발
+	    ->로그인
 		->로그인 Id, password
 			-> 성공 case -> 아이디 비밀번호가 맞았을때
-			-> 실패 case -> 1.비밀번호 틀렸을때 2. 빈값 3.입력형식
-	validation library java
+			-> 실패 case -> 1.비밀번호 틀렸을때 2. 빈값 3.입력형식  
+      
+	> validation library java
 	-> javascript에서 validate 체크할 필요없다 backend에서 validate체크해도된다. 보안상 문제만 없게 한다면
-	https://www.slideshare.net/JunyiSong1/scrum-on-user-story
-	http://neonebula.egloos.com/2200122
+	[참고링크](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)
+	[참고링크2](http://neonebula.egloos.com/2200122)
