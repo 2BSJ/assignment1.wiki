@@ -26,3 +26,6 @@
 
 	[참고링크](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)  
 	[참고링크2](http://neonebula.egloos.com/2200122)
+### 1.2 1주차에서 변경사항
+##### erd 다이어그램
+##### 시퀀스 다이어그램
