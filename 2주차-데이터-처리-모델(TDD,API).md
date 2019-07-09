@@ -22,6 +22,7 @@
 			-> 실패 case -> 1.비밀번호 틀렸을때 2. 빈값 3.입력형식  
       
 	> validation library java
-	-> javascript에서 validate 체크할 필요없다 backend에서 validate체크해도된다. 보안상 문제만 없게 한다면
-	[참고링크](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)
+	-> javascript에서 validate 체크할 필요없다 backend에서 validate체크해도된다. 보안상 문제만 없게 한다면  
+
+	[참고링크](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)  
 	[참고링크2](http://neonebula.egloos.com/2200122)
