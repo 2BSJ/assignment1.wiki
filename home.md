@@ -34,7 +34,8 @@
 [Rest API](https://gmlwjd9405.github.io/2018/09/21/rest-and-restful.html)  
 [Junit을 이용한 단위테스트](https://epthffh.tistory.com/entry/Junit%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%8B%A8%EC%9C%84%ED%85%8C%EC%8A%A4%ED%8A%B8)  
 [Junit MockMVC](https://wedul.site/131)  
-[Junit spring 자세하게 설명 정독](https://ktko.tistory.com/entry/JUnit-Test?category=703665)
+[Junit spring 자세하게 설명 정독](https://ktko.tistory.com/entry/JUnit-Test?category=703665)  
+[Junit spring 설명 2 ](https://effectivesquid.tistory.com/entry/Spring-test-%EC%99%80-Junit4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 #### 바로가기
 ---
