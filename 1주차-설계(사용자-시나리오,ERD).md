@@ -55,6 +55,9 @@
 <img src='https://github.com/2BSJ/Cafe24-assignment1/blob/master/week1/img/usecase%20diagram.PNG'>
 
 ### 2.2 usecase 사용자 시나리오 만들기
+<details>
+	<summary>예시</summary>
+
 ##### 회원가입 유스케이스 시나리오
 1. Usecase
     - 회원가입
@@ -73,6 +76,7 @@
 
     `E2. 등록하려는 아이디가 이미 존재할 경우`
       1. 중복체크 후 아이디가 중복될 경우 아이디 옵션에 커서를 이동시킨다.
+</details>
 ---
 
 ##### 카테고리등록 유스케이스 시나리오
