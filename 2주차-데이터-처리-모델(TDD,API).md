@@ -24,8 +24,8 @@
 	> validation library java
 	-> javascript에서 validate 체크할 필요없다 backend에서 validate체크해도된다. 보안상 문제만 없게 한다면  
 
-	[참고링크](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)  
-	[참고링크2](http://neonebula.egloos.com/2200122)
+	[사용자스토리 관련 참고자료1](https://www.slideshare.net/JunyiSong1/scrum-on-user-story)  
+	[사용자스토리 관련 참고자료2](http://neonebula.egloos.com/2200122)
 ### 1.2 1주차에서 변경사항
 ##### erd 다이어그램
 ##### 시퀀스 다이어그램
